@@ -42,6 +42,8 @@ jobs:
           BDUS_API_KEY: ${{ secrets.BDUS_API_KEY }}
           PUBLIC_BDUS_URL: ${{ secrets.BDUS_BASE_URL }}
           PUBLIC_BDUS_TOKEN: ${{ secrets.BDUS_API_KEY }}
+          # Ends up in the client bundle: read-only key, FortNet Zotero group only
+          PUBLIC_ZOTERO_API_KEY: ${{ secrets.PUBLIC_ZOTERO_API_KEY }}
         run: npm run build
 
       - name: Upload Pages artifact
